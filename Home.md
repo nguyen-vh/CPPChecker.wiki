@@ -1,1 +1,3 @@
 Welcome to the CPPChecker wiki, your comprehensive guide to understanding the macros utilized within the program. This section provides in-depth information about these macros, their functionalities, and how they contribute to the overall program.
+
+The program utilizes namespace hiding to invoke non-existent members in the provided code intentionally. To guarantee the correct functionality of this code, it is essential for the user to encapsulate the provided code within a namespace named "STUDENT". By placing the code in this namespace, any potential conflicts with existing names in other namespaces are avoided, and the program operates as intended.
