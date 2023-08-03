@@ -1,7 +1,7 @@
-M_OUTPUT is a macro to verify the output of the provided code. If the output matches the given string, the template will return true. It should be above the macro "M_MAIN" and simply called "M_OUTPUT()".
+M_OUTPUT is a macro to verify the output of the provided code. If the output matches the given string, the template will return true. It should be above the macro "M_MAIN" and simply called "M_OUTPUT".
 
 ``` 
-#define M_OUTPUT( ) \
+#define M_OUTPUT \
 template <typename T> \
 bool check_output( T&& main_call , const std::string& expectedOutput ) { \
     std::stringstream output_stream; \
