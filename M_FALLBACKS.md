@@ -1,0 +1,1 @@
+M_FALLBACKS Macro which adds fallbacks for the calls in M_MAIN. It is highly advisable to have M_FALLBACKS as first call.
