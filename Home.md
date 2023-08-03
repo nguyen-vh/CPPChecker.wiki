@@ -1,1 +1,1 @@
-Welcome to the CPPChecker wiki!
+Welcome to the CPPChecker wiki, your comprehensive guide to understanding the macros utilized within the program. This section provides in-depth information about these macros, their functionalities, and how they contribute to the overall program.
