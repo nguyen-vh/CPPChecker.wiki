@@ -1,6 +1,6 @@
 M_CLASS_AND_MEMBER_2 is a macro that combines the class, where its members are being checked, with the names provided from either M_CLASS_HAS_MEMBER or M_CLASS_HAS_MEMBER_T. It also includes strings representing the names of the members, which are used for generating output messages. Let's take an example to illustrate its usage: M_CLASS_AND_MEMBER_2(AnExampleClass, check_sprint_f_t, "void sprint()", check_sprint_t, "int sprint").
 
-When calling this template, it will only return true if both members exist within the class and, for type checking, only if they have the correct types, too.
+When calling this template, it will only return true if both members exist within the class and, for type checking, only if they have the correct types.
 
 ```
 #define M_CLASS_AND_MEMBER_2( CLASSNAME, NAME_FROM_HAS_MEMBER, MEMBER_STRING, NAME_FROM_HAS_MEMBER_2, MEMBER_STRING_2 ) \
