@@ -1,4 +1,4 @@
-M_CLASS_AND_MEMBER_1 combines the class in which the members are being checked with the name given from either M_CLASS_HAS_MEMBER or M_CLASS_HAS MEMBER_T and a string with the name of the member for the output message. Example: M_CLASS_AND_MEMBER_1( AnExampleClass, check_sprint_f_t, "sprint()")
+M_CLASS_AND_MEMBER_1 is a macro that combines the class where its members are being checked with the name provided from either M_CLASS_HAS_MEMBER or M_CLASS_HAS_MEMBER_T, along with a string representing the name of the member, which is used for generating an output message. Let's take an example to illustrate its usage: M_CLASS_AND_MEMBER_1(AnExampleClass, check_sprint_f_t, "sprint()").
 
 ```
 #define M_CLASS_AND_MEMBER_1( CLASSNAME, NAME_FROM_HAS_MEMBER, MEMBER_STRING ) \
