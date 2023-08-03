@@ -1,4 +1,8 @@
-By calling M_CLASS_HAS_MEMBER( check_sprint, sprint ), the macro creates 2 templates for SFINAE and the template call will return true if a variable inside a class is called "sprint" (for functions call M_CLASS_HAS_MEMBER( check_sprint_f, sprint() )) otherwise returns false. This is regardless of type.
+The macro "M_CLASS_HAS_MEMBER" is designed to facilitate Substitution Failure Is Not An Error (SFINAE) techniques in C++ templates. By calling "M_CLASS_HAS_MEMBER(check_sprint, sprint)", the macro generates two templates that allow for conditional evaluation. The purpose of these templates is to determine whether a variable named "sprint" exists inside a given class, regardless of its type.
+
+To check for the existence of a member variable "sprint" within a class, one can use the macro like this: "M_CLASS_HAS_MEMBER(check_sprint, sprint)". Similarly, if you want to check for the existence of a member function named "sprint()", you can use the macro as follows: "M_CLASS_HAS_MEMBER(check_sprint_f, sprint())".
+
+If the "sprint" member variable or function is present within the class, the template call will return "true". On the other hand, if no such member exists, the template will return "false".
 
 ```
 #define M_CLASS_HAS_MEMBER( NAME, MEMBER ) \
