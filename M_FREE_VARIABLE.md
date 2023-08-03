@@ -1,5 +1,5 @@
 M_FREE_VARIABLEN is a macro designed to determine the existence of a free variable based on its name and type. When provided with the function name and type, the macro returns true if a corresponding free variable with that name exists, and false otherwise. Example: M_FREE_VARIABLE(sprint, double)
-Note: It uses a type "char" for fallbacks, so checking a free variable of type char always returns true.
+Note: It uses a type "char" for fallbacks, so checking a free variable of type "char" always returns true.
 
 ```
 #define M_FREE_VARIABLE( VARIABLE_NAME, TYPE ) \
