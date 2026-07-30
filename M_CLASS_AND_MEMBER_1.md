@@ -2,7 +2,7 @@ M_CLASS_AND_MEMBER_1 is a macro that combines the class where its members are be
 
 When calling this template, it will only return true if the member exist within the class and, for type checking, only if it had the correct type.
 
-```
+```cpp
 #define M_CLASS_AND_MEMBER_1( CLASSNAME, NAME_FROM_HAS_MEMBER, MEMBER_STRING ) \
 namespace TASK::TESTER{ using CLASSNAME = No; } \
 template <typename T> \
